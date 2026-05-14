@@ -1,0 +1,19 @@
+city,panel_type,brand_example,grid_tariff_inr,installation_multiplier,year_1_generation_kwh_per_sqm,year_1_savings_inr_per_sqm,lifetime_25yr_savings_inr_per_sqm,estimated_upfront_cost_inr_per_sqm,net_profit_inr_per_sqm,payback_period_years,roi_percentage_25yr,viability_category,city_rank_by_roi
+Mumbai,Budget,Waaree / Vikram Solar,14.33,1.10,304.31,4361.0,100335.0,11000.0,89335.0,2.52,812.1,HIGHLY VIABLE,1
+Chennai,Budget,Waaree / Vikram Solar,12.15,1.05,302.23,3672.0,84489.0,10500.0,73989.0,2.86,704.7,HIGHLY VIABLE,2
+Hyderabad,Budget,Waaree / Vikram Solar,10.0,1.00,307.03,3070.0,70644.0,10000.0,60644.0,3.26,606.4,HIGHLY VIABLE,3
+Kolkata,Budget,Waaree / Vikram Solar,9.21,1.00,263.04,2423.0,55740.0,10000.0,45740.0,4.13,457.4,VIABLE,4
+Delhi,Budget,Waaree / Vikram Solar,8.0,1.10,282.06,2256.0,51918.0,11000.0,40918.0,4.87,372.0,VIABLE,5
+Bengaluru,Budget,Waaree / Vikram Solar,5.8,1.05,315.61,1831.0,42118.0,10500.0,31618.0,5.74,301.1,VIABLE,6
+Mumbai,Premium,REC / LONGi HiMO,14.33,1.10,399.41,5724.0,134823.0,16133.0,118690.0,2.82,735.7,HIGHLY VIABLE,1
+Chennai,Premium,REC / LONGi HiMO,12.15,1.05,396.68,4820.0,113530.0,15400.0,98130.0,3.2,637.2,HIGHLY VIABLE,2
+Hyderabad,Premium,REC / LONGi HiMO,10.0,1.00,402.98,4030.0,94927.0,14667.0,80260.0,3.64,547.2,HIGHLY VIABLE,3
+Kolkata,Premium,REC / LONGi HiMO,9.21,1.00,345.24,3180.0,74900.0,14667.0,60233.0,4.61,410.7,VIABLE,4
+Delhi,Premium,REC / LONGi HiMO,8.0,1.10,370.2,2962.0,69763.0,16133.0,53630.0,5.45,332.4,VIABLE,5
+Bengaluru,Premium,REC / LONGi HiMO,5.8,1.05,414.24,2403.0,56595.0,15400.0,41195.0,6.41,267.5,MARGINAL,6
+Mumbai,Standard,Tata Power Solar,14.33,1.10,342.35,4906.0,114210.0,13200.0,101010.0,2.69,765.2,HIGHLY VIABLE,1
+Chennai,Standard,Tata Power Solar,12.15,1.05,340.01,4131.0,96172.0,12600.0,83572.0,3.05,663.3,HIGHLY VIABLE,2
+Hyderabad,Standard,Tata Power Solar,10.0,1.00,345.41,3454.0,80413.0,12000.0,68413.0,3.47,570.1,HIGHLY VIABLE,3
+Kolkata,Standard,Tata Power Solar,9.21,1.00,295.92,2725.0,63448.0,12000.0,51448.0,4.4,428.7,VIABLE,4
+Delhi,Standard,Tata Power Solar,8.0,1.10,317.31,2539.0,59097.0,13200.0,45897.0,5.2,347.7,VIABLE,5
+Bengaluru,Standard,Tata Power Solar,5.8,1.05,355.06,2059.0,47942.0,12600.0,35342.0,6.12,280.5,MARGINAL,6
