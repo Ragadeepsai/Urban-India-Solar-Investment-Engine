@@ -1,7 +1,0 @@
-city,state,import_rate,export_rate,discom,source
-Bengaluru,Karnataka,5.8,2.62,BESCOM,KERC FY25-26
-Delhi,Delhi,8,3,BSES/TPDDL,DERC FY25
-Mumbai,Maharashtra,14.33,3.1,Adani Electric,MERC FY25
-Hyderabad,Telangana,10,3.15,TGSPDCL,TGERC 2025
-Chennai,Tamil Nadu,12.15,2.5,TANGEDCO,TNERC July 2025
-Kolkata,West Bengal,9.21,4.8,CESC,WBERC FY25-26
