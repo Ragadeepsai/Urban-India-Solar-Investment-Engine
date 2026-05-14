@@ -1,4 +1,4 @@
-# 🌞 Urban India Solar Investment Decision Engine
+# Urban India Solar Investment Decision Engine
 
 > **End-to-end data pipeline + business intelligence tool for solar investment decisions across 6 major Indian cities**
 
