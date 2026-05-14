@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: gold_solar_roi
+    columns:
+      - name: city
+        tests:
+          - not_null
+      - name: payback_period_years
+        tests:
+          - not_null
+      - name: roi_percentage_25yr
+        tests:
+          - not_null
+
+  - name: silver_solar_joined
+    columns:
+      - name: city
+        tests:
+          - not_null
+      - name: monthly_irradiance_kwh_m2
+        tests:
+          - not_null
