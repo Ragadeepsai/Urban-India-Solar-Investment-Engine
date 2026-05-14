@@ -12,9 +12,9 @@
 
 ## 📌 Business Problem
 
-India's PM Surya Ghar scheme offers up to ₹78,000 in solar subsidies — but most households have no way to evaluate whether solar is actually worth it for *their* city, roof size, and electricity usage. This project answers that question with 20 years of real NASA irradiance data and a financial model that calculates payback period, lifetime savings, and 25-year ROI for every city × panel type combination.
+India's PM Surya Ghar scheme offers up to ₹78,000 in solar subsidies - but most households have no way to evaluate whether solar is actually worth it for *their* city, roof size, and electricity usage. This project answers that question with 20 years of real NASA irradiance data and a financial model that calculates payback period, lifetime savings, and 25-year ROI for every city × panel type combination.
 
-**Key insight discovered:** Electricity tariff rate — not solar irradiance — is the dominant ROI driver.
+**Key insight discovered:** Electricity tariff rate - not solar irradiance - is the dominant ROI driver.
 > Mumbai Premium delivers **735% ROI** vs Bengaluru's **267%** despite receiving *less* sunlight.
 
 ---
@@ -52,26 +52,26 @@ NASA POWER API (20 years)          Reference Data (CSV seeds)
 
 ## 🔧 Technical Highlights
 
-### Silver Layer — `silver_solar_joined.sql`
+### Silver Layer - `silver_solar_joined.sql`
 - Uses **3 CTEs** to isolate NASA data, city tariff rates, and monthly day counts
 - **LEFT JOINs** three seed tables on city and month_num keys
 - Computes `monthly_irradiance_kwh_m2 = daily_irradiance × days_in_month` across 20 years
 - All table references use dbt's `{{ ref() }}` for dependency tracking
 
-### Gold Layer — `gold_solar_roi.sql`
-- `{{ config(materialized='table') }}` — persists results as a physical table in DuckDB
+### Gold Layer - `gold_solar_roi.sql`
+- `{{ config(materialized='table') }}` - persists results as a physical table in DuckDB
 - **`CROSS JOIN`** generates all 18 city × panel type combinations in a single pass
 - **Regional installation multipliers** built into CASE WHEN logic (Mumbai/Delhi: 1.10x, Bengaluru/Chennai: 1.05x)
 - **25-year financial model** using geometric degradation: `irradiance × efficiency × (1 - (1-degradation)^25) / degradation`
-- **`RANK() OVER (PARTITION BY panel_type ORDER BY payback_period ASC)`** — ranks cities within each panel category by ROI
+- **`RANK() OVER (PARTITION BY panel_type ORDER BY payback_period ASC)`** - ranks cities within each panel category by ROI
 - Viability classification: HIGHLY VIABLE / VIABLE / MARGINAL / NOT VIABLE based on payback period thresholds
 
-### Data Quality Gatekeeper — `dq_gatekeeper.py`
+### Data Quality Gatekeeper - `dq_gatekeeper.py`
 - Validates raw CSV ingestion before any data enters DuckDB
 - Built in **pure Python** with no external dependencies to resolve OS-level AppLocker constraints
 - Checks: schema integrity, null values, numeric range validation, city name consistency
 
-### dbt Schema Tests — `schema.yml`
+### dbt Schema Tests - `schema.yml`
 - `not_null` tests on critical columns: `city`, `payback_period_years`, `roi_percentage_25yr` in Gold layer
 - `not_null` tests on `city`, `monthly_irradiance_kwh_m2` in Silver layer
 - Tests run automatically on every `dbt test` execution
@@ -81,9 +81,9 @@ NASA POWER API (20 years)          Reference Data (CSV seeds)
 ## 📊 Power BI Dashboard Features
 
 - **Dynamic DAX measures** for year-1 savings, lifetime savings, and net profit
-- **PM Surya Ghar subsidy integration** — applies up to ₹78,000 cap automatically
+- **PM Surya Ghar subsidy integration** - applies up to ₹78,000 cap automatically
 - **0.5% annual panel degradation** modelled across 25 years
-- **User-driven EV scenario toggle** — shows ROI impact of EV charging offset
+- **User-driven EV scenario toggle** - shows ROI impact of EV charging offset
 - City × panel type slicer for custom comparison views
 
 ---
